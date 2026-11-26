@@ -41,7 +41,8 @@ st.image(banner, use_container_width=True)
 
 # Display the application description
 st.write(
-    "Predict whether a telecom customer is likely to churn using trained Logistic Regression model."
+    "Predict customer churn using machine learning and explore"
+    "insights that support customer retention decisions."
 )
 
 st.info("Enter customers details to generate a churn prediction.")
@@ -54,8 +55,6 @@ def load_model():
     return joblib.load(model_path)
 
 model = load_model()
-
-st.success("Trained Logistic Regression model loaded successfully!")
 
 
 
@@ -677,3 +676,19 @@ with tab2:
                     "incentives to customers with a high risk of churn.")
 
 
+
+#Footer
+st.divider()
+
+st.markdown(
+    """
+    <div style="text-align:center; color:gray; padding:15px;">
+        <p><strong>Customer Churn Prediction</strong><p>
+        <p>Customer Analytics | Machine Learning<p>
+        <p>Powered by Logistic Regression</p> 
+    <div>    
+
+    """,
+    unsafe_allow_html=True
+
+)
