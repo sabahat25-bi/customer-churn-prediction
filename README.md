@@ -7,6 +7,12 @@ This project focuses on predicting customer churn for a telecommunications compa
 
 The project includes exploratory data analysis, statistical analysis, machine learning model comparison, and an interactive Streamlit application for churn prediction.
 
+## Live Application
+
+The Streamlit application is deployed and available online.
+
+[Open Customer Churn Prediction App](https://customer-churn-prediction-bi.streamlit.app/)
+
 ## Business Objective
 
 Customer churn can lead to revenue loss and increased customer acquisition costs.
