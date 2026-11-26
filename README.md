@@ -100,13 +100,13 @@ The project includes an interactive web application with two main sections:
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/sabahat25-bi/customer-churn-prediction.git
 ```
 
 Navigate to the project folder:
 
 ```bash
-cd Customer_Churn_Project
+cd customer-churn-prediction
 ```
 
 Install the required libraries:
